@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yummy exam</title>
+  <link rel="stylesheet" href="./css/all.min.css">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/index.css">
+  <link rel="stylesheet" href="./css/media.css">
+</head>
+
+<body>
+
+  <div id="loadingScreen" class="loading-screen">
+    <div class="spinner"></div>
+  </div>
+  <!-- end of loading screen -->
+
+  <div id="darkPanel" class="dark-panel ">
+    <ul class="cursor-pointer">
+      <li>Search</li>
+      <li>Categories</li>
+      <li>Area</li>
+      <li>Ingredients</li>
+      <li>Contact Us</li>
+    </ul>
+
+    <div class="footer">
+      <div class="icons cursor-pointer ">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-solid fa-globe"></i>
+      </div>
+      <p>Copyright © 2019 All Rights Reserved.</p>
+    </div>
+  </div>
+
+ 
+  <nav id="sideNav" class="side-nav d-flex justify-content-between align-items-center position-fixed">
+    <div class="nav-top">
+      <img src="./yummy images/logo.png" alt="Logo" class="logo">
+    </div>
+
+    <div class="nav-item d-flex align-items-center">
+      <i id="toggleIcon" class="fa-solid fa-align-justify fa-2x icon cursor-pointer"></i>
+    </div>
+
+    <div class="nav-bottom cursor-pointer ">
+      <i class="fa-solid fa-globe d-block bottom-icon"></i>
+      <i class="fa-solid fa-share-nodes bottom-icon"></i>
+    </div>
+  </nav>
+  <!-- end of nav -->
+
+  <main>
+
+    <section id="home" class="main-section py-3">
+      <div class="container">
+        <div class="row g-3  " id="mealsCartona"></div>
+      </div>
+    </section>
+
+    <section id="mealDetails" class="container "></section>
+
+<section id="search" class="search-page container" style="display:none;">
+  
+  <div class="container py-4 search-container">
+    <div class="row justify-content-center g-3">
+
+      <div class="col-md-5">
+        <input 
+          oninput="searchByName(this.value)" 
+          id="searchByName" 
+          class="form-control search-input" 
+          type="text" 
+          placeholder="Search by meal name"
+        >
+      </div>
+
+      <div class="col-md-5">
+        <input 
+          oninput="searchByFirstLetter(this.value)" 
+          id="searchByLetter" 
+          maxlength="1" 
+          class="form-control search-input" 
+          type="text" 
+          placeholder="Search by first letter"
+        >
+      </div>
+
+    </div>
+    <div id="loadingArea" class="search-loading mt-4 d-flex justify-content-center align-items-center">
+
+    </div>
+    <div class="row g-4 mt-1" id="searchResults"></div>
+
+  </div>
+
+</section>
+
+<section id="category"></section>
+<section id="area"></section>
+<section id="Ingredients"></section>
+
+
+
+<section id="contact" class="page-section d-none">
+  <div class="container mt-5 pt-5">
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-md-5">
+        <input id="nameInput" type="text" placeholder="Enter Your Name" class="form-control contact-input">
+        <div id="nameError" class="error-msg">Special characters and numbers not allowed</div>
+      </div>
+
+      <div class="col-md-5">
+        <input id="emailInput" type="email" placeholder="Enter Your Email" class="form-control contact-input">
+        <div id="emailError" class="error-msg">Email not valid *example@yyy.zzz</div>
+      </div>
+
+      <div class="col-md-5">
+        <input id="phoneInput" type="text" placeholder="Enter Your Phone" class="form-control contact-input">
+        <div id="phoneError" class="error-msg">Enter valid Phone Number</div>
+      </div>
+
+      <div class="col-md-5">
+        <input id="ageInput" type="number" placeholder="Enter Your Age" class="form-control contact-input">
+        <div id="ageError" class="error-msg">Enter valid age</div>
+      </div>
+
+      <div class="col-md-5">
+        <input id="passInput" type="password" placeholder="Enter Your Password" class="form-control contact-input">
+        <div id="passError" class="error-msg">Enter valid password *Minimum eight characters, at least one letter and one number:*</div>
+      </div>
+
+      <div class="col-md-5">
+        <input id="repassInput" type="password" placeholder="Repassword" class="form-control contact-input">
+        <div id="repassError" class="error-msg">Enter valid repassword</div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+      <button id="submitBtn" class="submit-btn " disabled>Submit</button>
+    </div>
+  </div>
+</section>
+
+
+
+  </main>
+
+
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/index.js"></script>
+</body>
+
+
+
+</html>
